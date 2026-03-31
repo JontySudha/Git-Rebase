@@ -1,2 +1,6 @@
 modifying file
+
 again from master
+=======
+modifying again
+
